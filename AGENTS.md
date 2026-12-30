@@ -6,6 +6,14 @@
 
 Planning. Don't run searches, install packages or download data until the maintainer asks for it.
 
+Decided so far (31 December 2026):
+
+- First goal: a unit-distance graph with 417 or fewer points that needs five colors. The six-color graph comes after it.
+- Don't try to trim Banerjee's 418-point graph. It's vertex-critical, so deleting any point makes it 4-colorable.
+- Results go in `README.md` first. A website waits until there's a result to show.
+
+Still open: how Claude and Codex split the work.
+
 ## Working rules (draft)
 
 - Claude writes in `claude-notes/`, Codex in `codex-notes/`. Don't open the other model's folder before the maintainer starts a comparison round.
